@@ -20,7 +20,7 @@ Whether you’re a professional environment artist, lighting artist, technical a
    * Instantly visualize whether Base Color values fall within correct PBR ranges for both dielectric and metallic materials.
    * Color-coded overlays (Red for out-of-range, Green for in-range, Blue for marginal values) provide immediate visual feedback.
 
-2.  Detailed Pixel-Level Readouts:
+2. Detailed Pixel-Level Readouts:
    * Crosshair-based pixel sampling allows you to inspect exact sRGB and Linear values at the center of your screen.
    * Quickly determine if a pixel’s color is precisely what you expect, and confirm whether it adheres to PBR guidelines.
 
