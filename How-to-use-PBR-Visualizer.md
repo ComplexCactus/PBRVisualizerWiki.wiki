@@ -31,7 +31,7 @@ For PBR Base Color Values, here's the range the tool is currently adhering to.
 | Dielectric Materials (Non-Metallic) | sRGB Value (0-255) | Linear Value (0-1) |
 | ------------- | ------------- | ------------- |
 | Minimum | 31 | 0.012 |
-| Ideal Minimum | 50  | 0.019 |
+| Ideal Minimum | 50  | 0.032 |
 | Maximum | 242  | 0.95 |
 
 | Conductor Materials (Metallic)  | sRGB Value (0-255) | Linear Value (0-1) |
