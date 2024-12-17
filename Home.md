@@ -11,7 +11,7 @@ Version 1.0
 
 
 With just a click, you can access custom debug views and overlays directly in your Unreal Engine viewport. PBR Visualizer makes it straightforward to pinpoint the root cause of material discrepancies, highlight out-of-range values, and confirm that your surfaces are conforming to expected material values. These features come packaged in an intuitive Editor Utility Widget. 
-You could also add the tool’s visualizations to your existing Buffer Visualization options for seamless toggling during lookdev and production,  unlocking the ability to assign hotkeys. (a few extra steps are needed for this, as the DefaultEngine.ini would need to be updated to include these, covered in the documentation)
+You could also add the tool’s visualizations to your existing Buffer Visualization options for seamless toggling during lookdev and production,  unlocking the ability to assign hotkeys. (a few extra steps are needed for this, as the project's DefaultEngine.ini or your engine's BaseEngine.ini would need to be updated to include these, covered in the documentation)
 
 Whether you’re a professional environment artist, lighting artist, technical artist, or a solo developer striving for polished visuals, PBR Visualizer is your one-stop solution for PBR material compliance checking and quick visual diagnostics.
 
