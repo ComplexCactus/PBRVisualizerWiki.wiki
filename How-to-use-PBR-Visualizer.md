@@ -46,6 +46,8 @@ For PBR Base Color Values, here's the range the tool is currently adhering to.
 This Debug view will read out the **color value** of the pixel in the center of your screen (in the middle of the crosshair) in both **sRGB** and **linear** space to make it easy to understand. 
 This is useful to get a quick sense of whether or not your materials color values are within a reasonable range, and whether it's the actual color you'd expect it to be. 
 <img width="1720" alt="{33F3A545-508E-47B2-A432-317D0F6925FA}" src="https://github.com/user-attachments/assets/2ac29e51-c191-4321-9165-cfd3ecb7dbb9" />
+_NOTE: Due to AA/TSR methods, this view may be jittery and results in numbers fluctuating a lot on the bottom left readout. To Prevent this, you can disable realtime by either clicking CTRL + R, or clicking in the top left of your viewport > Viewport Options > Realtime._
+
 The debug view can be accessed through this button:
 
 ![BaseColorDebugButton](https://github.com/user-attachments/assets/c87517f0-8442-41b5-934e-84e9e8d8b5d9)
@@ -55,6 +57,7 @@ The debug view can be accessed through this button:
 ### PBR Compliance Debug
 This Debug view uses a Red-Blue-Green color gradient and patterns to show whether pixels in your screen are PBR compliant (Red for broken values, Green for good bright values, and blue in-between). 
 <img width="1720" alt="{4574F348-F551-437B-A847-5CA9849E422D}" src="https://github.com/user-attachments/assets/4d022160-946d-40e1-9bd8-c72206efa1f4" />
+_NOTE: Due to AA/TSR methods, this view may be jittery and results in numbers fluctuating a lot on the bottom left readout. To Prevent this, you can disable realtime by either clicking CTRL + R, or clicking in the top left of your viewport > Viewport Options > Realtime._
 
 This Debug view will also read out the color value of whichever pixels your crosshair in the center of your screen is looking at. 
 
@@ -68,6 +71,7 @@ The debug view can be accessed through this button:
 ### Material Debug Views
 This debug view includes a set of scaled down viewport panels displaying Base Color Roughness, Metallic, Specular, Normal, AO and PBR Visualization Debug all at the same time values, with sliders reflecting values of your center pixel (where your crosshair is pointing). This can be useful to quickly spot any potential issues in materials in a scene.
 <img width="1720" alt="{9363F1A0-0A22-4182-BA13-41A8B3339EBD}" src="https://github.com/user-attachments/assets/583b7d6c-7926-4841-ad59-823c6e720281" />
+_NOTE: Due to AA/TSR methods, this view may be jittery and results in numbers fluctuating a lot on the bottom left readout. To Prevent this, you can disable realtime by either clicking CTRL + R, or clicking in the top left of your viewport > Viewport Options > Realtime._
 
 The debug view can be accessed through this button:
 
