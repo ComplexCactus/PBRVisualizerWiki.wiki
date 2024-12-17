@@ -2,6 +2,17 @@
 The purpose of this plugin is to simplify debugging materials in your Unreal Engine viewport.
 These are accessible through an Editor Utility Widget, containing a button for each viewport. They can also be added to your engine's buffer visualizations fairly easily, and hot-keyed from there!
 
+Once installed, make sure to enable it in your plugins window in Unreal Engine:
+
+<img width="386" alt="{225E353D-856C-4302-B58F-781D4E2F82AE}" src="https://github.com/user-attachments/assets/a34ae715-1db7-4e4c-83ce-0ae4e0d1e6e0" />
+
+Then, find the plugin in your content browser, right click EUW_PBRVisualizer, and click "Run Editor Utility Widget", and scale/position the widget wherever you like:
+<img width="689" alt="image" src="https://github.com/user-attachments/assets/530c966b-dd8a-4792-a850-402f6b506d55" />
+
+
+***
+
+### Values used by the tool
 For PBR Base Color Values, here's the range the tool is currently adhering to.
 
 | Dielectric Materials (Non-Metallic) | sRGB Value (0-255) | Linear Value (0-1) |
@@ -48,6 +59,32 @@ The debug view can be accessed through this button:
 To get out of the buffer visualizations through the widget, simply click the big "Cancel" button.
 
 ![CancelButton](https://github.com/user-attachments/assets/63fd5cb7-72c8-4f01-a37a-9773ce778182)
+
+## Optional - Add the views as Buffer Visualizations & Add Hotkeys
+To make these show up in your engines Buffer Visualizations, you'll have to add them to your project's DefaultEngine.ini or your BaseEngine.ini. The path for your project would look like this: ProjectName/Config/DefaultEngine.ini. Or for your BaseEngine.ini it'd be your Unreal Engine installation path: UE_Version/Engine/Config/BaseEngine.ini. Simply open this in your text editor of choice (something like Notepad++ works perfectly for this).
+
+Underr Engine.BufferVisualizationMaterials, paste the following paths:
+
+| Engine.BufferVisualizationMaterials to paste |
+| ------------- |
+| BaseColorDebug=(Material="/PBRVisualizer/MaterialLibrary/Materials/PPM_BaseColorDebug_01a.PPM_BaseColorDebug_01a", Name=LOCTEXT("BaseColorDebug", "Base Color Debug")
+PBRComplianceDebug=(Material="/PBRVisualizer/MaterialLibrary/Materials/PPM_PBRValidation_01a.PPM_PBRValidation_01a", Name=LOCTEXT("PBRComplianceDebug", "PBR Compliance Debug")
+PBRMaterialDebug=(Material="/PBRVisualizer/MaterialLibrary/Materials/PPM_MaterialDebugViews_01a.PPM_MaterialDebugViews_01a", Name=LOCTEXT("PBRMaterialDebug", "PBR Material Debug") |
+
+This would be the result:
+
+<img width="850" alt="{488169AA-1282-435C-8574-15C2CB086532}" src="https://github.com/user-attachments/assets/0dbeaae3-13bb-4534-bfc7-c48fb37dfa73" />
+
+And, this makes them available in Unreal Engine, and makes it possible to assign hotkeys!
+<img width="669" alt="image" src="https://github.com/user-attachments/assets/9ac2101d-128b-419f-bb02-54da0e4b2da6" />
+
+To assign hotkeys:
+1. Go to Editor Preferences > General > Keyboard Shortcuts
+2. Find the debug view you want to add (search functionality)
+3. Assign the hotkey you'd like.
+4. Make sure nothing else is using the same hotkey.
+<img width="1057" alt="image" src="https://github.com/user-attachments/assets/7944591c-d869-45fa-a890-4ab46bc2b40a" />
+
 
 
 
