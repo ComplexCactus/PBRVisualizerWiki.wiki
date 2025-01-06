@@ -9,6 +9,8 @@ Version 1.0
 
 **Empower your Unreal Art workflows with real-time PBR compliance checks and intuitive visual material diagnostics.**
 
+Product Link: [FAB](https://www.fab.com/listings/2f1fdba3-3c45-4cad-9008-fb1ee9f65e99)
+
 Video Documentation: [Youtube Video](https://youtu.be/7k1i12C3d5c)
 
 With just a click, you can access custom debug views and overlays directly in your Unreal Engine viewport. PBR Visualizer makes it straightforward to pinpoint the root cause of material discrepancies, highlight out-of-range values, and confirm that your surfaces are conforming to expected material values. These features come packaged in an intuitive Editor Utility Widget. 
