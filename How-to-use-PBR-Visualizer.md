@@ -13,6 +13,10 @@
 The purpose of this plugin is to simplify debugging materials in your Unreal Engine viewport.
 These are accessible through an Editor Utility Widget, containing a button for each viewport. They can also be added to your engine's buffer visualizations if desired, and hot-keyed through there!
 
+Product Link: [FAB](https://www.fab.com/listings/2f1fdba3-3c45-4cad-9008-fb1ee9f65e99)
+
+Video Documentation: [Youtube Video](https://youtu.be/7k1i12C3d5c)
+
 
 Once installed, make sure to enable it in your plugins window in Unreal Engine:
 
