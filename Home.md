@@ -3,9 +3,9 @@
 
 # "PBR Visualizer - a Material Debugging & Visualization Toolset"
 
-Version 1.0
-
-
+Version 1.1.0
+ * New in 1.1.0 - Customization!
+ * New in 1.1.0 - Color Blindness Visualizations!
 
 **Empower your Unreal Art workflows with real-time PBR compliance checks and intuitive visual material diagnostics.**
 
