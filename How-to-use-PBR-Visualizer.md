@@ -8,6 +8,8 @@
   * [Optional - Add the views as Buffer Visualizations & Add Hotkeys](#optional---add-the-views-as-buffer-visualizations---add-hotkeys)
 
 ***
+  * [New in 1.1 - Customization!](#new-in-11---customization)
+  * [New in 1.1 - Color Blindness Visualizations!](#new-in-11---color-blindness-visualizations)
 
 ### Introduction
 The purpose of this plugin is to simplify debugging materials in your Unreal Engine viewport.
@@ -115,6 +117,25 @@ To assign hotkeys:
 4. Make sure nothing else is using the same hotkey.
 <img width="1057" alt="image" src="https://github.com/user-attachments/assets/7944591c-d869-45fa-a890-4ab46bc2b40a" />
 
+***
+
+### New in 1.1 - Customization!
+
+ 
+To customize the values of your PBR debug visualization, simply open MPC_PBRVisualizer_01a, and tweak the values to your liking.
+_PBRVisualizer/MaterialLibrary/ParameterCollection/MPC_PBRVisualizer_01a_
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a61f55b6-4547-40c8-a131-fe0253c4bd7a" />
+
+
+### New in 1.1 - Color Blindness Visualizations!
+
+To help give an idea of what your game/art may look like for others, you can now use a new dropdown menu added as a separate Editor Utility Widget to the tool (right-click, Run Editor Utility Widget):
+
+_PBRVisualizer/EUW_ColorBlindness_
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/41b30cff-6219-45e3-b309-da5fa57b4beb" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/ad1d2f23-f5c4-4a8e-97a6-ddd06ddf03f2" />
 
 
 
